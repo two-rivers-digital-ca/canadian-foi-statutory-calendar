@@ -1,0 +1,39 @@
+{
+  "name": "@two-rivers-digital/canadian-foi-statutory-calendar",
+  "version": "1.0.0",
+  "description": "Zero-dependency Canadian Freedom of Information (FOI / ATIP / MFIPPA / FIPPA / FOIP / LAFOIP) statutory holiday and due-date calendar engine.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "canada",
+    "foi",
+    "atip",
+    "mfippa",
+    "fippa",
+    "foip",
+    "lafoip",
+    "statutory-holidays",
+    "business-days",
+    "govtech"
+  ],
+  "homepage": "https://tworiversdigital.ca/tools/foi-deadline-calculator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/two-rivers-digital-ca/canadian-foi-statutory-calendar.git"
+  },
+  "author": "Two Rivers Digital Inc. <hello@tworiversdigital.ca> (https://tworiversdigital.ca)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
